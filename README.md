@@ -53,3 +53,5 @@ The GitHub section calls GitHub's public REST API from the browser. If the API i
 - Check all project repository permissions and descriptions.
 - Review the resume PDF for any personal details you do not want public.
 - Test the site on mobile and desktop.
+
+Rakib
